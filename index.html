@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");if(t==="light")document.documentElement.classList.add("light");var l=localStorage.getItem("lang");if(l)document.documentElement.lang=l}catch(e){}</script>
+  <meta name="description" content="Phyo Chit Ko — aspiring software developer focused on Java, Spring Boot, Laravel and React Native.">
+  <title>Phyo Chit Ko | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Space Grotesk', 'sans-serif'] },
+        colors: { ink: 'rgb(var(--ink) / <alpha-value>)', panel: 'rgb(var(--panel) / <alpha-value>)', line: 'rgb(var(--line) / <alpha-value>)', mint: 'rgb(var(--mint) / <alpha-value>)', blueglow: 'rgb(var(--blueglow) / <alpha-value>)' },
+        boxShadow: { glow: '0 0 50px rgba(101,230,194,.12)' }
+      }}
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-ink text-slate-100 font-sans antialiased selection:bg-mint selection:text-ink">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="font-display text-lg font-bold tracking-tight">phyo<span class="text-mint">.</span>dev</a>
+      <div class="hidden items-center gap-8 md:flex">
+        <a class="nav-link" href="#about" data-i18n="nav.about">About</a><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a><a class="nav-link" href="#journey" data-i18n="nav.journey">Journey</a>
+        <a href="#contact" class="rounded-full border border-mint/40 px-5 py-2 text-sm font-semibold text-mint transition hover:bg-mint hover:text-ink"><span data-i18n="nav.talk">Let's talk ↗</span></a>
+      </div>
+      <div class="flex items-center gap-2"><select id="lang-select" class="rounded-lg border border-line bg-transparent px-2 py-2 text-sm text-slate-200" aria-label="Language"><option value="en">EN</option><option value="my">မြန်မာ</option><option value="ja">日本語</option></select><button id="theme-toggle" type="button" class="flex h-10 w-10 items-center justify-center rounded-lg border border-line text-lg text-slate-200 transition hover:border-mint/60" aria-label="Switch light / dark mode"></button><button id="menu-toggle" class="rounded-lg border border-line p-2 text-slate-200 md:hidden" aria-label="Open navigation" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-white/5 bg-ink/95 px-5 py-4 md:hidden">
+      <div class="flex flex-col gap-4"><a href="#about" data-i18n="nav.about">About</a><a href="#skills" data-i18n="nav.skills">Skills</a><a href="#projects" data-i18n="nav.projects">Projects</a><a href="#journey" data-i18n="nav.journey">Journey</a><a href="#contact" class="text-mint" data-i18n="nav.contact">Contact ↗</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="relative mx-auto flex min-h-screen max-w-7xl items-center px-5 pb-20 pt-32 lg:px-8">
+      <div class="grid w-full items-center gap-14 lg:grid-cols-[1.15fr_.85fr]">
+        <div class="reveal">
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-mint/20 bg-mint/5 px-4 py-2 text-xs font-semibold tracking-wide text-mint"><span class="status-dot"></span> <span data-i18n="hero.badge">OPEN TO INTERNSHIP OPPORTUNITIES</span></div>
+          <p class="mb-4 text-sm font-semibold uppercase tracking-[.28em] text-slate-400" data-i18n="hero.hello">Hello, I'm</p>
+          <h1 class="font-display text-5xl font-bold leading-[1.06] tracking-tight sm:text-6xl xl:text-7xl">Phyo Chit<br><span class="gradient-text">Ko.</span></h1>
+          <h2 class="mt-6 max-w-xl text-xl font-medium text-slate-200 sm:text-2xl" data-i18n="hero.title">Aspiring Software Developer <span class="text-mint">building useful digital experiences.</span></h2>
+          <p class="mt-6 max-w-xl text-base leading-8 text-slate-400" data-i18n="hero.intro">I enjoy turning ideas into practical applications. My current focus is backend development with Java and Spring Boot, while continuing to grow my frontend and mobile development skills.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#projects" class="rounded-full bg-mint px-6 py-3 text-sm font-bold text-ink transition hover:-translate-y-1 hover:shadow-glow"><span data-i18n="hero.cta1">Explore my work ↗</span></a>
+            <a href="#contact" data-cv-placeholder class="rounded-full border border-line px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-mint/60 hover:text-mint"><span data-i18n="hero.cta2">Download CV ↓</span></a>
+          </div>
+          <div class="mt-12 flex items-center gap-5 text-xs text-slate-500"><span class="h-px w-10 bg-slate-700"></span> <span data-i18n="hero.based">BASED IN MYANMAR</span> <span class="text-slate-700">/</span> <span data-i18n="hero.remote">AVAILABLE FOR REMOTE COLLABORATION</span></div>
+        </div>
+        <div class="relative mx-auto w-full max-w-md reveal">
+          <div class="absolute -inset-5 rounded-[2rem] border border-mint/10 rotate-6"></div>
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/10 hero-card bg-gradient-to-br from-slate-800 via-panel to-[#0b2829] p-7 shadow-glow">
+            <div class="flex items-center justify-between"><span class="font-display text-sm font-semibold text-slate-300">developer.profile</span><span class="text-xs text-mint">● online</span></div>
+            <div class="my-10 flex justify-center">
+              <div class="avatar-ring flex h-56 w-56 items-center justify-center rounded-full">
+  <picture>
+    <source type="image/webp" srcset="assets/profile-480.webp 480w, assets/profile-800.webp 800w" sizes="224px">
+    <img src="assets/profile-800.jpg" srcset="assets/profile-480.jpg 480w, assets/profile-800.jpg 800w" sizes="224px" width="800" height="800" alt="Phyo Chit Ko" fetchpriority="high" decoding="async" class="h-full w-full rounded-full object-cover object-top">
+  </picture>
+</div>
+            </div>
+            <div class="space-y-3 rounded-2xl border border-white/5 bg-black/20 p-5 font-mono text-xs sm:text-sm">
+              <p><span class="text-blueglow">const</span> developer = {</p>
+              <p class="pl-4"><span class="text-mint">name</span>: <span class="text-amber-200">'Phyo Chit Ko'</span>,</p>
+              <p class="pl-4"><span class="text-mint">focus</span>: <span class="text-amber-200">'Software Development'</span>,</p>
+              <p class="pl-4"><span class="text-mint">mindset</span>: <span class="text-amber-200">'Always learning'</span></p>
+              <p>};</p>
+            </div>
+            <div class="absolute -right-3 top-28 float-badge rounded-xl border border-white/10 bg-[#172538] px-4 py-3 shadow-xl"><div class="text-xs text-slate-400" data-i18n="hero.learning">Currently learning</div><div class="mt-1 text-sm font-semibold text-mint">React Native + TypeScript</div></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="absolute bottom-8 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs text-slate-500 md:flex"><span data-i18n="hero.scroll">SCROLL TO EXPLORE</span> <span class="animate-bounce text-mint">↓</span></a>
+    </section>
+
+    <section id="about" class="section-wrap">
+      <div class="section-kicker" data-i18n="about.kicker">01 / ABOUT ME</div>
+      <div class="grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
+        <div class="reveal"><h2 class="section-title" data-i18n="about.title">Curious mind.<br><span class="gradient-text">Practical builder.</span></h2></div>
+        <div class="reveal">
+          <p class="text-lg leading-9 text-slate-300" data-i18n="about.p1">I'm an IT learner with a background in hospitality and hands-on technical support. Working with people taught me to communicate clearly, stay organized, and approach problems with patience. Now I'm applying those strengths to software development.</p>
+          <p class="mt-5 leading-8 text-slate-400" data-i18n="about.p2">I am developing my skills across Java, Spring Boot, Laravel, databases, and modern frontend tools. I value readable code, thoughtful user experiences, and learning by building real projects with a team.</p>
+          <div class="mt-9 grid grid-cols-2 gap-4 sm:grid-cols-3">
+            <div class="stat-card"><div class="text-2xl font-display font-bold text-mint">2020</div><div class="mt-1 text-xs text-slate-500" data-i18n="about.s1">Basic education completed</div></div>
+            <div class="stat-card"><div class="text-2xl font-display font-bold text-mint">N3</div><div class="mt-1 text-xs text-slate-500" data-i18n="about.s2">JLPT certification</div></div>
+            <div class="stat-card"><div class="text-2xl font-display font-bold text-mint">FE</div><div class="mt-1 text-xs text-slate-500" data-i18n="about.s3">Fundamental IT exam passed</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-wrap">
+      <div class="section-kicker" data-i18n="skills.kicker">02 / TOOLKIT</div>
+      <div class="mb-12 flex flex-wrap items-end justify-between gap-5"><h2 class="section-title reveal" data-i18n="skills.title">Tools I work <span class="gradient-text">with.</span></h2><p class="max-w-md text-sm leading-7 text-slate-400 reveal" data-i18n="skills.desc">A growing toolkit across application development, databases, and developer workflows.</p></div>
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3 data-i18n="skills.backend">Backend</h3><p>Java · Spring Boot · Laravel · PHP</p><div class="skill-line"><span style="width:75%"></span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">◈</div><h3 data-i18n="skills.frontend">Frontend</h3><p>HTML · CSS · JavaScript · Bootstrap · React basics</p><div class="skill-line"><span style="width:68%"></span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">▤</div><h3 data-i18n="skills.mobile">Mobile</h3><p>React Native · Expo · TypeScript</p><div class="skill-line"><span style="width:48%"></span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌬</div><h3 data-i18n="skills.tools">Tools & Data</h3><p>MySQL · SQL · Git · GitHub · Linux · AWS fundamentals</p><div class="skill-line"><span style="width:62%"></span></div></article>
+      </div>
+      <p class="mt-5 text-xs text-slate-600" data-i18n="skills.note">Skill indicators are illustrative, not formal proficiency ratings. Update them as your experience grows.</p>
+    </section>
+
+    <section id="projects" class="section-wrap">
+      <div class="section-kicker" data-i18n="projects.kicker">03 / SELECTED WORK</div>
+      <div class="mb-12 flex flex-wrap items-end justify-between gap-5"><h2 class="section-title reveal" data-i18n="projects.title">Things I'm <span class="gradient-text">building.</span></h2><span class="text-sm text-slate-500" data-i18n="projects.sub">PROJECTS & PRACTICE</span></div>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <article class="project-card reveal">
+          <div class="project-art art-store"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>electromark.store</span></div><div class="mock-content"><div class="mock-nav">ELECTROMARK <span>SHOP　 CATEGORIES　 CART</span></div><div class="mock-hero"><small>TECH THAT MOVES YOU</small><strong>Find your<br>next upgrade.</strong><div class="mock-button">EXPLORE PRODUCTS ↗</div></div><div class="mock-products"><b></b><b></b><b></b></div></div></div></div>
+          <div class="p-7"><div class="mb-3 flex items-center justify-between gap-3"><span class="project-type" data-i18n="p1.type">FULL-STACK WEB PRACTICE</span><span class="rounded-full border border-amber-300/20 bg-amber-300/5 px-3 py-1 text-[10px] font-semibold text-amber-200" data-i18n="p1.status">IN DEVELOPMENT</span></div><h3 class="font-display text-2xl font-bold">ElectroMark — E-commerce</h3><p class="mt-3 leading-7 text-slate-400" data-i18n="p1.desc">An electronics store concept focused on product browsing, category management, authentication, and an admin workflow.</p><div class="mt-5 flex flex-wrap gap-2"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Thymeleaf</span><span class="tag">MySQL</span></div><div class="mt-6 flex gap-5 text-sm"><a class="project-link" href="#" data-placeholder-link data-i18n="proj.repo">GitHub repository ↗</a><span class="text-slate-600" data-i18n="p1.demo">Demo coming soon</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art art-restaurant"><div class="restaurant-ui"><div class="restaurant-side"><b>R.</b><span>▦</span><span>▤</span><span>◷</span><span>⚙</span></div><div class="restaurant-main"><small>OVERVIEW / ADMIN</small><strong>Good afternoon.</strong><div class="restaurant-stats"><i></i><i></i><i></i></div><div class="restaurant-table"><b></b><b></b><b></b><b></b></div></div></div></div>
+          <div class="p-7"><div class="mb-3 flex items-center justify-between gap-3"><span class="project-type" data-i18n="p2.type">TEAM PROJECT CONCEPT</span><span class="rounded-full border border-amber-300/20 bg-amber-300/5 px-3 py-1 text-[10px] font-semibold text-amber-200" data-i18n="p2.status">IN PROGRESS</span></div><h3 class="font-display text-2xl font-bold" data-i18n="p2.title">Restaurant Management System</h3><p class="mt-3 leading-7 text-slate-400" data-i18n="p2.desc">A multi-role restaurant platform concept covering branch operations, table and order workflows, and an administration interface.</p><div class="mt-5 flex flex-wrap gap-2"><span class="tag">React Native</span><span class="tag">Laravel</span><span class="tag">Supabase</span><span class="tag">TypeScript</span></div><div class="mt-6 flex gap-5 text-sm"><a class="project-link" href="#" data-placeholder-link data-i18n="p2.link">Project details ↗</a><span class="text-slate-600" data-i18n="p2.case">Case study in progress</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art art-car"><div class="car-scene"><div class="car-label">DRIVE YOUR WAY</div><div class="car-shape"><span></span></div><div class="car-bottom"><b>PREMIUM</b><b>FLEXIBLE</b><b>RELIABLE</b></div></div></div>
+          <div class="p-7"><div class="mb-3 flex items-center justify-between gap-3"><span class="project-type" data-i18n="p3.type">MOBILE LEARNING PROJECT</span><span class="rounded-full border border-blue-300/20 bg-blue-300/5 px-3 py-1 text-[10px] font-semibold text-blue-200" data-i18n="p3.status">PRACTICE</span></div><h3 class="font-display text-2xl font-bold" data-i18n="p3.title">Car Rental Mobile App</h3><p class="mt-3 leading-7 text-slate-400" data-i18n="p3.desc">A hands-on mobile development project to practice navigation, reusable components, screens, and app structure with Expo.</p><div class="mt-5 flex flex-wrap gap-2"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">TypeScript</span></div><div class="mt-6 flex gap-5 text-sm"><a class="project-link" href="#" data-placeholder-link data-i18n="proj.repo">GitHub repository ↗</a><span class="text-slate-600" data-i18n="p3.learn">Learning project</span></div></div>
+        </article>
+        <article class="project-card flex flex-col justify-between reveal">
+          <div class="p-7"><div class="mb-7 flex h-12 w-12 items-center justify-center rounded-2xl border border-mint/20 bg-mint/10 text-2xl text-mint">＋</div><span class="project-type" data-i18n="p4.type">MORE COMING SOON</span><h3 class="mt-3 font-display text-2xl font-bold" data-i18n="p4.title">The next idea starts here.</h3><p class="mt-3 max-w-sm leading-7 text-slate-400" data-i18n="p4.desc">I keep learning by experimenting, building small features, and improving the projects I already have.</p></div>
+          <div class="border-t border-line px-7 py-5 text-sm text-slate-500"><span data-i18n="p4.foot">Build · Learn · Refine</span> <span class="float-right text-mint">↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="section-wrap">
+      <div class="section-kicker" data-i18n="journey.kicker">04 / MY JOURNEY</div><h2 class="section-title mb-12 reveal" data-i18n="journey.title">Learning is a <span class="gradient-text">continuous process.</span></h2>
+      <div class="timeline max-w-3xl">
+        <div class="timeline-item reveal"><span class="timeline-year" data-i18n="j1.y">CURRENT</span><div><h3 data-i18n="j1.t">IT & Software Development Studies</h3><p data-i18n="j1.d">Building practical skills in Java, web development, React Native, databases, and team-based project work.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-year" data-i18n="j2.y">CERTIFICATION</span><div><h3 data-i18n="j2.t">Fundamental Information Technology Engineer</h3><p data-i18n="j2.d">Passed the FE examination, strengthening my foundation in core IT concepts.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-year" data-i18n="j3.y">LANGUAGE</span><div><h3 data-i18n="j3.t">Japanese Language Proficiency Test — N3</h3><p data-i18n="j3.d">Passed JLPT N3 and continuing to study toward the next level.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-year" data-i18n="j4.y">EARLIER EXPERIENCE</span><div><h3 data-i18n="j4.t">Hospitality & Technical Support</h3><p data-i18n="j4.d">Developed customer service, teamwork, time management, and basic CCTV installation and setup experience.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-year">2020</span><div><h3 data-i18n="j5.t">Completed Basic Education</h3><p data-i18n="j5.d">Completed basic education and began exploring the next steps in my learning journey.</p></div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-wrap pb-28">
+      <div class="contact-panel reveal">
+        <div class="section-kicker" data-i18n="contact.kicker">05 / GET IN TOUCH</div>
+        <div class="grid gap-10 lg:grid-cols-[1fr_.8fr] lg:items-end">
+          <div><h2 class="section-title" data-i18n="contact.title">Have a project<br>in <span class="gradient-text">mind?</span></h2><p class="mt-6 max-w-lg leading-8 text-slate-400" data-i18n="contact.desc">I'm open to internship opportunities, collaboration, and conversations about software development. Feel free to reach out.</p></div>
+          <div class="space-y-4">
+            <a id="email-link" href="mailto:your.email@example.com" class="contact-row"><span><small>EMAIL</small><strong id="email-text">your.email@example.com</strong></span><span>↗</span></a>
+            <a id="github-link" href="#" data-placeholder-link class="contact-row"><span><small>GITHUB</small><strong data-i18n="contact.github">Update your GitHub profile link</strong></span><span>↗</span></a>
+            <a id="linkedin-link" href="#" data-placeholder-link class="contact-row"><span><small>LINKEDIN</small><strong data-i18n="contact.linkedin">Add your LinkedIn profile</strong></span><span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-white/5 px-5 py-7"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 text-xs text-slate-500 sm:flex-row lg:px-3"><span>© <span id="year"></span> Phyo Chit Ko. <span data-i18n="footer.tag">Designed & built with care.</span></span><a href="#home" class="transition hover:text-mint" data-i18n="footer.top">Back to top ↑</a></div></footer>
+  <script src="js/config.js"></script><script src="js/i18n.js"></script><script src="js/main.js"></script>
+</body>
+</html>

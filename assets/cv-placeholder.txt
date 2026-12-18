@@ -1,0 +1,1 @@
+Replace this file with your real CV PDF, then update cvPath in js/config.js to the PDF filename.
